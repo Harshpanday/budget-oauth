@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["N2BX26LWQW.com.harshstacy.budget.app"],
+        "components": [
+          { "/": "/plaid/*", "comment": "Plaid OAuth redirect back into Budget App" }
+        ]
+      }
+    ]
+  }
+}

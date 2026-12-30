@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budget App — returning…</title>
+  <style>
+    body { font-family: -apple-system, system-ui, sans-serif; display: grid;
+           place-items: center; min-height: 100vh; margin: 0; color: #333; }
+    .card { text-align: center; padding: 2rem; }
+  </style>
+</head>
+<body>
+  <!--
+    This page exists only so the Plaid OAuth redirect URI (https://<domain>/plaid/)
+    resolves to a real HTTPS page. On iOS, the Associated Domains + AASA file make the
+    OS hand this URL to the Budget App instead of loading this page, so users normally
+    never see it. It's shown only as a fallback (e.g. app not installed).
+  -->
+  <div class="card">
+    <h1>Returning to Budget App…</h1>
+    <p>You can close this tab and return to the app.</p>
+  </div>
+</body>
+</html>
